@@ -1,6 +1,6 @@
 # Typewriter
 
-Paper and ink: Courier typography, square controls, ruled sidebars, editorial tabs, and warm Light and Dark surfaces.
+Typed manuscript on warm paper: Courier Prime for writing, a quiet sans for the interface, ribbon red used sparingly, carbon-blue links, borderless panes and a full typewriter icon set, in Light and Dark.
 
 ## Installation
 
@@ -8,6 +8,8 @@ Install this repository through Valley's Themes settings, or download the ZIP fr
 
 ## Package
 
-`manifest.json` defines the theme identity. `theme.css` provides its appearance. `SHOWCASE.md` contains the Community previews.
+`manifest.json` defines the theme identity. `config.json` declares the bundled fonts and the icon set in `assets/icons/` (every system icon, drawn for this theme). `theme.css` provides its appearance. `SHOWCASE.md` contains the Community previews.
+
+Fonts: Courier Prime and IBM Plex Sans, both under the SIL Open Font License 1.1; the licence texts are in `assets/fonts/`.
 
 Licensed under MIT by nausicaa.
