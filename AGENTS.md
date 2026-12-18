@@ -4,7 +4,7 @@ Typewriter is a Valley theme: a typed manuscript on warm paper. Light is cream b
 
 ## Decisions
 
-- Typography (18 Dec): notes, headings, code and panel titles use Courier Prime (a heavier, more legible Courier); the interface uses IBM Plex Sans 400/500. Thin system Courier is never the default. A user's own font choice still applies. Note text is set at 94% of the user's text size (about 14px at the default 15px), because Courier's wide advance reads larger than a proportional face; never above the user's size (18 Dec: +4px read as far too big).
+- Typography (18 Dec): notes, headings, code and panel titles use Courier Prime (a heavier, more legible Courier); the interface uses IBM Plex Sans 400/500. Thin system Courier is never the default. A user's own font choice still applies. Note text is set at 87.5% of the user's text size (14px at the default 16px), the same as every Valley theme; code and headings scale from it. Never above that (18 Dec: +4px read as far too big, and 94% still read oversized).
 - Paper on paper (18 Dec): panes, sidebars, tab strip and status bar are separated by tone only (pane, chrome, well, raised), never by rules or outlines. Only controls (inputs, buttons, checkboxes, switches) carry a border. Menus and popovers float on a soft two-layer shadow with a hairline.
 - No accent edge bars, stripes, offset shadows, ruled lines or paper textures (18 Dec). The active tab, Icon Rail item, file and selected Settings row are an ink tint, never a frame; the active tab's corner pseudo-elements are hidden.
 - Radius: 2px on controls, 3px on menus, 0 on tabs and content blocks.
