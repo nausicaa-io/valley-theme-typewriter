@@ -41,7 +41,7 @@ While you edit, the caret is ribbon red and code sits on a slightly deeper paper
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week calendar with the studio's meetings and events on warm paper.">
+  <img src="gallery/light/calendar.png" alt="A week calendar with writing sittings and research trips on warm paper.">
 </picture>
 
 Calendar and every other plugin page take the paper tones, the ink and the IBM Plex Sans interface. Panes, sidebars, the tab strip and the status bar are separated by tone only, never by lines, and the active tab or row is an ink tint rather than a frame.

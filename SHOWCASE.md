@@ -16,7 +16,7 @@ While you edit, the caret is ribbon red and code sits on a slightly deeper paper
 
 ## Plugins on the same paper
 
-![A week calendar with the studio's meetings and events on warm paper.](gallery/dark/calendar.png)
+![A week calendar with writing sittings and research trips on warm paper.](gallery/dark/calendar.png)
 
 Calendar and every other plugin page take the paper tones, the ink and the IBM Plex Sans interface. Panes, sidebars, the tab strip and the status bar are separated by tone only, never by lines, and the active tab or row is an ink tint rather than a frame.
 
