@@ -1,5 +1,7 @@
 # Typewriter
 
+## Your notes, typed on warm paper
+
 Write on warm paper in a typed face: Courier Prime for your notes, a quiet sans for the interface, ribbon red used sparingly and carbon-blue links.
 
 ![A short-story draft in a typed face on warm paper, with a checklist, a word-count table and a quote, beside the file tree.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Calendar and every other plugin page take the paper tones, the ink and the IBM P
 
 ## Bond paper or ribbon black
 
-![The Themes page in Settings with this theme selected and its own icons in the side navigation.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Light is cream bond paper with near-black ink; Dark is a warm ribbon black with cream ink. The theme follows Valley's Light and Dark appearance, which you switch in the status bar, and brings its own drawing for every system icon, as in the Settings navigation.
 

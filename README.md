@@ -49,8 +49,8 @@ Calendar and every other plugin page take the paper tones, the ink and the IBM P
 ## Bond paper or ribbon black
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme selected and its own icons in the side navigation.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Light is cream bond paper with near-black ink; Dark is a warm ribbon black with cream ink. The theme follows Valley's Light and Dark appearance, which you switch in the status bar, and brings its own drawing for every system icon, as in the Settings navigation.
